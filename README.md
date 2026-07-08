@@ -1,6 +1,6 @@
 # spc-reader-skill
 
-一个用于**解析读取 SPC 光谱文件（`.spc`）**的 AI Agent Skill，基于 [`pyspectra`](https://pypi.org/project/pyspectra/) 封装，把光谱数据读取为 `pandas.DataFrame`（行=样本，列=波数）并提取元信息。
+一个用于**解析读取 SPC 光谱文件（`.spc`）** 的 AI Agent Skill，基于 [`pyspectra`](https://pypi.org/project/pyspectra/) 封装，把光谱数据读取为 `pandas.DataFrame`（行=样本，列=波数）并提取元信息。
 
 只负责**解析读取**，不含峰高/峰面积计算、归一化、统计分析、绘图等下游处理。
 
